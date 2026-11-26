@@ -1,0 +1,498 @@
+{
+ "labels": [
+  {
+   "code": "6013204494678",
+   "file": "labels/label_000.png"
+  },
+  {
+   "code": "6107053787088",
+   "file": "labels/label_001.png"
+  },
+  {
+   "code": "5125878950815",
+   "file": "labels/label_002.png"
+  },
+  {
+   "code": "7718689227719",
+   "file": "labels/label_003.png"
+  },
+  {
+   "code": "2990230636118",
+   "file": "labels/label_004.png"
+  },
+  {
+   "code": "3672316195694",
+   "file": "labels/label_005.png"
+  },
+  {
+   "code": "7445822662976",
+   "file": "labels/label_006.png"
+  },
+  {
+   "code": "7712866112812",
+   "file": "labels/label_007.png"
+  },
+  {
+   "code": "4577232022767",
+   "file": "labels/label_008.png"
+  },
+  {
+   "code": "6566352260652",
+   "file": "labels/label_009.png"
+  },
+  {
+   "code": "9941159365873",
+   "file": "labels/label_010.png"
+  },
+  {
+   "code": "2771629359609",
+   "file": "labels/label_011.png"
+  },
+  {
+   "code": "9372657105027",
+   "file": "labels/label_012.png"
+  },
+  {
+   "code": "0554105204806",
+   "file": "labels/label_013.png"
+  },
+  {
+   "code": "2583199567946",
+   "file": "labels/label_014.png"
+  },
+  {
+   "code": "7151290994968",
+   "file": "labels/label_015.png"
+  },
+  {
+   "code": "9376400197314",
+   "file": "labels/label_016.png"
+  },
+  {
+   "code": "4349686285872",
+   "file": "labels/label_017.png"
+  },
+  {
+   "code": "2648641028045",
+   "file": "labels/label_018.png"
+  },
+  {
+   "code": "7787234089645",
+   "file": "labels/label_019.png"
+  },
+  {
+   "code": "4384762016407",
+   "file": "labels/label_020.png"
+  },
+  {
+   "code": "9899160474513",
+   "file": "labels/label_021.png"
+  },
+  {
+   "code": "2823959389365",
+   "file": "labels/label_022.png"
+  },
+  {
+   "code": "8163563147505",
+   "file": "labels/label_023.png"
+  },
+  {
+   "code": "1023305672481",
+   "file": "labels/label_024.png"
+  },
+  {
+   "code": "6680577733286",
+   "file": "labels/label_025.png"
+  },
+  {
+   "code": "6624541530037",
+   "file": "labels/label_026.png"
+  },
+  {
+   "code": "3939324306468",
+   "file": "labels/label_027.png"
+  },
+  {
+   "code": "3117345185846",
+   "file": "labels/label_028.png"
+  },
+  {
+   "code": "9441618183678",
+   "file": "labels/label_029.png"
+  },
+  {
+   "code": "8986112703973",
+   "file": "labels/label_030.png"
+  },
+  {
+   "code": "0895701679170",
+   "file": "labels/label_031.png"
+  },
+  {
+   "code": "6702899423130",
+   "file": "labels/label_032.png"
+  },
+  {
+   "code": "8513166446800",
+   "file": "labels/label_033.png"
+  },
+  {
+   "code": "7023609217733",
+   "file": "labels/label_034.png"
+  },
+  {
+   "code": "5802058578259",
+   "file": "labels/label_035.png"
+  },
+  {
+   "code": "7124223127559",
+   "file": "labels/label_036.png"
+  },
+  {
+   "code": "1758344884433",
+   "file": "labels/label_037.png"
+  },
+  {
+   "code": "6081898984867",
+   "file": "labels/label_038.png"
+  },
+  {
+   "code": "6466884142283",
+   "file": "labels/label_039.png"
+  },
+  {
+   "code": "9762623311277",
+   "file": "labels/label_040.png"
+  },
+  {
+   "code": "5930318688643",
+   "file": "labels/label_041.png"
+  },
+  {
+   "code": "0919799476777",
+   "file": "labels/label_042.png"
+  },
+  {
+   "code": "4182154310634",
+   "file": "labels/label_043.png"
+  },
+  {
+   "code": "0721290883813",
+   "file": "labels/label_044.png"
+  },
+  {
+   "code": "1740302465709",
+   "file": "labels/label_045.png"
+  },
+  {
+   "code": "5144065507700",
+   "file": "labels/label_046.png"
+  },
+  {
+   "code": "3243517874949",
+   "file": "labels/label_047.png"
+  },
+  {
+   "code": "0865358199420",
+   "file": "labels/label_048.png"
+  },
+  {
+   "code": "7578427371384",
+   "file": "labels/label_049.png"
+  },
+  {
+   "code": "2660962337736",
+   "file": "labels/label_050.png"
+  },
+  {
+   "code": "5973477369534",
+   "file": "labels/label_051.png"
+  },
+  {
+   "code": "1066379873200",
+   "file": "labels/label_052.png"
+  },
+  {
+   "code": "3352621951924",
+   "file": "labels/label_053.png"
+  },
+  {
+   "code": "3821300122646",
+   "file": "labels/label_054.png"
+  },
+  {
+   "code": "4409198460942",
+   "file": "labels/label_055.png"
+  },
+  {
+   "code": "1784067189685",
+   "file": "labels/label_056.png"
+  },
+  {
+   "code": "2093212329180",
+   "file": "labels/label_057.png"
+  },
+  {
+   "code": "5500877533298",
+   "file": "labels/label_058.png"
+  },
+  {
+   "code": "8001516285211",
+   "file": "labels/label_059.png"
+  },
+  {
+   "code": "9745940125741",
+   "file": "labels/label_060.png"
+  },
+  {
+   "code": "4718355271629",
+   "file": "labels/label_061.png"
+  },
+  {
+   "code": "0371156479812",
+   "file": "labels/label_062.png"
+  },
+  {
+   "code": "6608325980133",
+   "file": "labels/label_063.png"
+  },
+  {
+   "code": "2712061978294",
+   "file": "labels/label_064.png"
+  },
+  {
+   "code": "7988734242220",
+   "file": "labels/label_065.png"
+  },
+  {
+   "code": "9158609084332",
+   "file": "labels/label_066.png"
+  },
+  {
+   "code": "9622912118119",
+   "file": "labels/label_067.png"
+  },
+  {
+   "code": "0060066437257",
+   "file": "labels/label_068.png"
+  },
+  {
+   "code": "9557504828353",
+   "file": "labels/label_069.png"
+  },
+  {
+   "code": "7184333478699",
+   "file": "labels/label_070.png"
+  },
+  {
+   "code": "6542278071435",
+   "file": "labels/label_071.png"
+  },
+  {
+   "code": "1240260618136",
+   "file": "labels/label_072.png"
+  },
+  {
+   "code": "1838971344361",
+   "file": "labels/label_073.png"
+  },
+  {
+   "code": "4039932075950",
+   "file": "labels/label_074.png"
+  },
+  {
+   "code": "1378050991104",
+   "file": "labels/label_075.png"
+  },
+  {
+   "code": "7096777708372",
+   "file": "labels/label_076.png"
+  },
+  {
+   "code": "2446586237467",
+   "file": "labels/label_077.png"
+  },
+  {
+   "code": "9615850684358",
+   "file": "labels/label_078.png"
+  },
+  {
+   "code": "7378290569853",
+   "file": "labels/label_079.png"
+  },
+  {
+   "code": "7442399356239",
+   "file": "labels/label_080.png"
+  },
+  {
+   "code": "4098241131078",
+   "file": "labels/label_081.png"
+  },
+  {
+   "code": "5420743543230",
+   "file": "labels/label_082.png"
+  },
+  {
+   "code": "3756573270667",
+   "file": "labels/label_083.png"
+  },
+  {
+   "code": "9998544736077",
+   "file": "labels/label_084.png"
+  },
+  {
+   "code": "7412903564771",
+   "file": "labels/label_085.png"
+  },
+  {
+   "code": "7391397119509",
+   "file": "labels/label_086.png"
+  },
+  {
+   "code": "0409940965668",
+   "file": "labels/label_087.png"
+  },
+  {
+   "code": "2897630395686",
+   "file": "labels/label_088.png"
+  },
+  {
+   "code": "4797345657490",
+   "file": "labels/label_089.png"
+  },
+  {
+   "code": "1450993439940",
+   "file": "labels/label_090.png"
+  },
+  {
+   "code": "3537099799128",
+   "file": "labels/label_091.png"
+  },
+  {
+   "code": "6544990292303",
+   "file": "labels/label_092.png"
+  },
+  {
+   "code": "7789735780472",
+   "file": "labels/label_093.png"
+  },
+  {
+   "code": "2828552749806",
+   "file": "labels/label_094.png"
+  },
+  {
+   "code": "3068059483578",
+   "file": "labels/label_095.png"
+  },
+  {
+   "code": "3428097978281",
+   "file": "labels/label_096.png"
+  },
+  {
+   "code": "8297817002019",
+   "file": "labels/label_097.png"
+  },
+  {
+   "code": "7523286459308",
+   "file": "labels/label_098.png"
+  },
+  {
+   "code": "1823149532039",
+   "file": "labels/label_099.png"
+  },
+  {
+   "code": "8924096027579",
+   "file": "labels/label_100.png"
+  },
+  {
+   "code": "4659223133710",
+   "file": "labels/label_101.png"
+  },
+  {
+   "code": "1747610522353",
+   "file": "labels/label_102.png"
+  },
+  {
+   "code": "3475896505699",
+   "file": "labels/label_103.png"
+  },
+  {
+   "code": "0355326624929",
+   "file": "labels/label_104.png"
+  },
+  {
+   "code": "6392311247781",
+   "file": "labels/label_105.png"
+  },
+  {
+   "code": "3301870439301",
+   "file": "labels/label_106.png"
+  },
+  {
+   "code": "6258465699978",
+   "file": "labels/label_107.png"
+  },
+  {
+   "code": "6675370211987",
+   "file": "labels/label_108.png"
+  },
+  {
+   "code": "8842434046368",
+   "file": "labels/label_109.png"
+  },
+  {
+   "code": "6508367851975",
+   "file": "labels/label_110.png"
+  },
+  {
+   "code": "5842528129253",
+   "file": "labels/label_111.png"
+  },
+  {
+   "code": "1109592614820",
+   "file": "labels/label_112.png"
+  },
+  {
+   "code": "5859098805821",
+   "file": "labels/label_113.png"
+  },
+  {
+   "code": "9136394024146",
+   "file": "labels/label_114.png"
+  },
+  {
+   "code": "5801107782401",
+   "file": "labels/label_115.png"
+  },
+  {
+   "code": "9235062565551",
+   "file": "labels/label_116.png"
+  },
+  {
+   "code": "6487731025085",
+   "file": "labels/label_117.png"
+  },
+  {
+   "code": "1387782078816",
+   "file": "labels/label_118.png"
+  },
+  {
+   "code": "9764115404658",
+   "file": "labels/label_119.png"
+  }
+ ],
+ "label_size_m": [
+  0.13165714285714286,
+  0.06582857142857143
+ ],
+ "module_mm": 0.9,
+ "belt": {
+  "length": 6.0,
+  "width": 0.5,
+  "top": 0.75
+ },
+ "camera": {
+  "height_above_belt": 0.9,
+  "hfov": 0.448
+ }
+}

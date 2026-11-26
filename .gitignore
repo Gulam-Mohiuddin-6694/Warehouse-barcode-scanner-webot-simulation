@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.wbproj
+worlds/.*.wbproj
+worlds/.*.jpg
+push_to_github.bat

@@ -1,0 +1,98 @@
+{
+  "_comment": "controllerArgs [\"--mode=p4_roi\", \"--speed=2.5\", \"--items=0\"]  or env P4CV_MODE / P4CV_SPEED / P4CV_ITEMS / P4CV_QUIT",
+  "default_mode": "p4_roi",
+  "default_speed": 2.5,
+  "compute": {
+    "_comment": "ESP32-P4 @400 MHz with PIE SIMD - ENGINEERING ESTIMATES, replace with measured values",
+    "cpu_hz": 400000000,
+    "cpp_roi_detect": 12,
+    "tracker_cycles": 20000,
+    "cpp_orientation": 6,
+    "cyc_per_scan_px": 25,
+    "scanlines": 9,
+    "decode_overhead_cycles": 80000,
+    "cpp_fullframe_decode": 45,
+    "ppa_pixels_per_s": 150000000
+  },
+  "roi": {
+    "downscale": 4,
+    "tensor_win": 5,
+    "min_energy": 50,
+    "energy_k": 4.0,
+    "min_coherence": 0.55,
+    "margin": 0.15,
+    "min_area_px": 4000,
+    "max_aspect": 6,
+    "max_rois_per_frame": 3,
+    "track_gate_px": 140,
+    "open_px": 3,
+    "max_area_px": 420000,
+    "max_attempts": 10,
+    "merge_px": 5,
+    "sign_win": 7,
+    "max_sign_ratio": 0.45
+  },
+  "items": {
+    "length": [
+      0.18,
+      0.4
+    ],
+    "width": [
+      0.15,
+      0.32
+    ],
+    "height": [
+      0.06,
+      0.22
+    ],
+    "gap": [
+      0.12,
+      0.45
+    ],
+    "yaw_deg": 15,
+    "label_yaw_jitter_deg": 12,
+    "lateral_jitter": 0.05
+  },
+  "modes": {
+    "naive_mcu": {
+      "label": "Naive MCU: 33 FPS, 4 ms auto-exposure, full-frame decode, 1 core",
+      "frame_period_ms": 30,
+      "exposure_ms": 4.0,
+      "brightness": 1.0,
+      "read_noise_dn": 2.0,
+      "roi_gating": false,
+      "dual_core": false,
+      "unlimited_compute": false
+    },
+    "p4_fullframe": {
+      "label": "ESP32-P4 100 FPS + 0.15 ms strobe, full-frame decode (no ROI gating)",
+      "frame_period_ms": 10,
+      "exposure_ms": 0.15,
+      "brightness": 0.85,
+      "read_noise_dn": 2.5,
+      "roi_gating": false,
+      "dual_core": true,
+      "unlimited_compute": false
+    },
+    "p4_roi": {
+      "label": "ESP32-P4 proposed: 100 FPS strobe + PPA + ROI-gated decode + tracking, 2 cores",
+      "frame_period_ms": 10,
+      "exposure_ms": 0.15,
+      "brightness": 0.85,
+      "read_noise_dn": 2.5,
+      "roi_gating": true,
+      "dual_core": true,
+      "unlimited_compute": false
+    },
+    "ideal_gpu": {
+      "label": "Reference x86/GPU smart camera: 100 FPS strobe, unlimited compute",
+      "frame_period_ms": 10,
+      "exposure_ms": 0.15,
+      "brightness": 0.85,
+      "read_noise_dn": 2.5,
+      "roi_gating": false,
+      "dual_core": true,
+      "unlimited_compute": true
+    }
+  }
+}
